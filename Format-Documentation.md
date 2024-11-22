@@ -56,9 +56,9 @@ offset|size|description
 -------------------------
 offset|size|description
 -------------------------
-0x0     4     magic ("PTLG")
-0x4     4     texture count
-0x8     4      unknown hash
+0x0     4      magic ("PTLG")
+0x4     4      texture count
+0x8     4      checksum?
 0xC     4      padding (0)
 
 
