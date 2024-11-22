@@ -38,7 +38,6 @@ offset|size|description
 0x4      4   unk (maybe texture encoding type?)
 0x8      4   unk
 0xB      1   unk (0x3 necessary for RGB5a3)
-
 0xE      2   texture width
 0x10     2   texture height
 0x20         beginning of texture data (most textures are CMPR)
