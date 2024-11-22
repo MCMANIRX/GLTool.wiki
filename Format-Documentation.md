@@ -28,7 +28,7 @@ offset|size|description
 0x0      4   texture hash (determines which textures are applied to which meshes (materials?) 
 0x4      4   offset to beginning of texture entry relative to ((texture count) * 0x10) + 0x20
 0x8      4   size of texture entry 
-
+0xC      4   offset to beginning of texture data relative to offset at 0x4 ( offset at 0x4 + (0x10 - this value). offset = 0 if this value is 0).
 
 Texture Entry Format:
 -------------------------
